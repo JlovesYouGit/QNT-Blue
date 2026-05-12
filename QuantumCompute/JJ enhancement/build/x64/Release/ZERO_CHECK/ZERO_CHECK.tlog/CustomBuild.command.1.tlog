@@ -1,0 +1,10 @@
+^C:\AMD\AMD SOFTWARE CLOUD EDITION 23.Q3\PACKAGES\APPS\QUANTUMCOMPUTE\JJ ENHANCEMENT\BUILD\CMAKEFILES\D796FF0BD95455EB552267B922E16260\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/JJ enhancement" "-BC:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/JJ enhancement/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/JJ enhancement/build/JJNeuralEnhancement.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

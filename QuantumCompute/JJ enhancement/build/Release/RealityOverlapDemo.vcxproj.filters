@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\JJ enhancement\src\RealityOverlapDemo.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\JJ enhancement\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{47546BA4-01E9-39FA-8B98-DC323018A223}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

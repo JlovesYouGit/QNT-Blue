@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/Bin64/QuantumMeshDLL/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

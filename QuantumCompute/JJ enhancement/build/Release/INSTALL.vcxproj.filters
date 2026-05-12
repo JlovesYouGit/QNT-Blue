@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\JJ enhancement\build\Release\CMakeFiles\b1e549bc86e8a30f97e6ae6800275055\INSTALL_force.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{C7949A0F-7E52-32DE-9D42-DF4621E41474}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

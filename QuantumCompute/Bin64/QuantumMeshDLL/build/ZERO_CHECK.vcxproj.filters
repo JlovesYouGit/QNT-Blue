@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\Bin64\QuantumMeshDLL\build\CMakeFiles\aeb935f41e0aa972ab1c96f54e7d9077\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{7FCA7493-D798-324F-B092-DEEDCEE2B2AA}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

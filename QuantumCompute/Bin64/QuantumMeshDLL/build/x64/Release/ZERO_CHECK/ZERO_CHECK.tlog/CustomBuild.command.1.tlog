@@ -1,0 +1,10 @@
+^C:\AMD\AMD SOFTWARE CLOUD EDITION 23.Q3\PACKAGES\APPS\QUANTUMCOMPUTE\BIN64\QUANTUMMESHDLL\BUILD\CMAKEFILES\AEB935F41E0AA972AB1C96F54E7D9077\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/Bin64/QuantumMeshDLL" "-BC:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/Bin64/QuantumMeshDLL/build" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/AMD/AMD Software Cloud Edition 23.Q3/Packages/Apps/QuantumCompute/Bin64/QuantumMeshDLL/build/QuantumMeshBoostDLL.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

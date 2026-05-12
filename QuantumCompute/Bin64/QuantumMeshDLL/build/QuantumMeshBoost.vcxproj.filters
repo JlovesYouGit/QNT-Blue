@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\Bin64\QuantumMeshDLL\QuantumMeshBoost.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\Bin64\QuantumMeshDLL\QuantumMeshBoost.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\Bin64\QuantumMeshDLL\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\AMD\AMD Software Cloud Edition 23.Q3\Packages\Apps\QuantumCompute\Bin64\QuantumMeshDLL\build\QuantumMeshBoost.def">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{910502FC-A1BC-33A7-B5D7-EECFB838A3D1}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{FCFD71F0-3FD0-3425-BA03-2FDC0248081E}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>
